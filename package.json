@@ -46,6 +46,16 @@
           "group": "navigation"
         }
       ]
+    },
+    "configuration": {
+      "title": "Mini Git Blame",
+      "properties": {
+        "miniGitBlame.showCommitHash": {
+          "type": "boolean",
+          "default": true,
+          "description": "Show commit hash in the inline blame annotation."
+        }
+      }
     }
   },
   "scripts": {
